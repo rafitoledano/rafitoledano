@@ -67,3 +67,19 @@ I'm [Rafi Toledano](https://rafitoledano.com/). I've completed [$1.4 Billion in 
 - [Traded](https://traded.co/investor/raphael-toledano/)
 - [About.me](https://about.me/raphaeltoledano)
 - [Website](https://rafitoledano.com/)
+- [Internet Archive](https://archive.org/details/@rafitoledano)
+- [Imgur](https://imgur.com/user/rafitoledano)
+- [DEV Community](https://dev.to/rafitoledano)
+
+## Podcast: Rafi Toledano
+
+Listen on [Apple Podcasts](https://podcasts.apple.com/us/podcast/id6849735865) · [Spotify](https://open.spotify.com/show/14LCd3ZQuZJb3FL0WrGkfu) · [Amazon Music](https://music.amazon.com/podcasts/f74b4c91-86af-4206-8bcd-dfd732d69370) · [iHeartRadio](https://iheart.com/podcast/352637476) · [Spreaker](https://www.spreaker.com/podcast/rafi-toledano--5692435) · [Deezer](https://www.deezer.com/show/1003909542) · [Podcast Addict](https://podcastaddict.com/podcast/rafi-toledano/7450643) · [Podchaser](https://www.podchaser.com/podcasts/rafi-toledano-6715549).
+
+1. [Rafi Toledano: Who We Are at Sorrento Property Group](https://www.spreaker.com/episode/rafi-toledano-who-we-are-at-sorrento-property-group--77153970)
+2. [Rafi Toledano: How Sorrento Transforms Its Communities](https://www.spreaker.com/episode/rafi-toledano-how-sorrento-transforms-its-communities--77153974)
+3. [Rafi Toledano: Why Sorrento Serves Those Who Served](https://www.spreaker.com/episode/rafi-toledano-why-sorrento-serves-those-who-served--77153976)
+4. [Rafi Toledano: Why People Matter in The Deal Itself](https://www.spreaker.com/episode/rafi-toledano-why-people-matter-in-the-deal-itself--77153975)
+5. [Rafi Toledano: Getting the Price Right in The Deal Itself](https://www.spreaker.com/episode/rafi-toledano-getting-the-price-right-in-the-deal-itself--77153977)
+6. [Rafi Toledano: The Role of Judgment in The Deal Itself](https://www.spreaker.com/episode/rafi-toledano-the-role-of-judgment-in-the-deal-itself--77154222)
+7. [Rafi Toledano: Housing Through Habitat for Humanity](https://www.spreaker.com/episode/rafi-toledano-housing-through-habitat-for-humanity--77154221)
+8. [Rafi Toledano: College Scholarships That Open Doors](https://www.spreaker.com/episode/rafi-toledano-college-scholarships-that-open-doors--77154223)
